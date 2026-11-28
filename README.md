@@ -42,6 +42,18 @@ Me encargo del producto entero. Tienes un solo responsable del diseño, el desar
   <a href="https://ger3dman.com/proyectos/"><img src="./assets/btn-proyectos.svg" height="46" alt="Ver todos los proyectos"></a>
 </p>
 
+## Tecnologías
+
+<div align="center">
+  <img src="./assets/tecnologias.svg" width="100%" alt="Tecnologías que uso, por pieza: app (React Native, Expo), web y panel (Next.js, React, TypeScript), IA (Gemini API, RAG), cobros (Stripe), servidor (Node.js, Express, Redis), datos (MongoDB Atlas, MySQL) y publicación (App Store, Google Play, Cloudflare, Koyeb, Vercel, Sentry)">
+</div>
+
+<div align="center">
+  <img src="./assets/codigo.svg" width="100%" alt="Mi código medido en 24 repositorios: reparto por lenguaje y en cuántos repositorios uso cada tecnología">
+</div>
+
+<sub>El segundo gráfico sale de medir el código versionado de mis 24 repositorios, públicos y privados.</sub>
+
 ## Cómo trabajo
 
 1. **Primero entiendo el negocio.** Antes de hablar de tecnología quiero saber quién va a usar el producto y qué tiene que conseguir.

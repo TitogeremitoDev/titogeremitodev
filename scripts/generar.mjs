@@ -6,6 +6,7 @@ import { hero } from './hero.mjs';
 import { piezas } from './piezas.mjs';
 import { ficha } from './ficha.mjs';
 import { boton, pie } from './extras.mjs';
+import { mapa, codigo } from './tecnologias.mjs';
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const guardar = (nombre, svg) => { fs.writeFileSync(path.join(RAIZ, 'assets', nombre), svg); console.log('✓', nombre, (svg.length / 1024).toFixed(1) + ' KB'); };
@@ -29,3 +30,5 @@ guardar('btn-web.svg', boton({ id: 'b2', texto: 'ger3dman.com', w: 190 }));
 guardar('btn-linkedin.svg', boton({ id: 'b3', texto: 'LinkedIn', w: 150 }));
 guardar('btn-proyectos.svg', boton({ id: 'b4', texto: 'Ver todos los proyectos', w: 300 }));
 guardar('pie.svg', pie());
+guardar('tecnologias.svg', mapa());
+guardar('codigo.svg', codigo());
