@@ -1,0 +1,37 @@
+# Cada día vuelve a dibujar el gráfico de actividad de la portada con los datos reales de GitHub.
+name: Actualizar gráfico de actividad
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actividad
+  cancel-in-progress: true
+
+jobs:
+  actividad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Bajar el repositorio
+        run: git clone --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Regenerar el gráfico con los datos de hoy
+        run: node scripts/actividad.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+
+      - name: Publicar solo si ha cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/actividad.svg
+          git diff --cached --quiet || { git commit -m "Actualiza el gráfico de actividad"; git push; }
