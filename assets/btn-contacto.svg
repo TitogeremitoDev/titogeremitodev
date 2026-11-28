@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 56" width="300" height="56" role="img" aria-label="Cuéntame tu proyecto">
+<defs><clipPath id="b1-c"><rect width="300" height="56" rx="14"/></clipPath><linearGradient id="b1-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>@keyframes br{0%,55%{transform:translateX(-140px) skewX(-20deg)}85%,100%{transform:translateX(360px) skewX(-20deg)}}.br{animation:br 3.8s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}.fl{animation:fl 1.4s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#b1-c)">
+<rect width="300" height="56" fill="#3FB950"/><rect class="br" x="0" y="-10" width="70" height="76" fill="url(#b1-s)"/>
+<text x="136" y="35" font-family="Archivo,-apple-system,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#04110A">Cuéntame tu proyecto</text>
+<text class="fl" x="262" y="35" font-family="Archivo,-apple-system,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif" font-size="20" font-weight="700" fill="#04110A">→</text>
+</g>
+
+</svg>

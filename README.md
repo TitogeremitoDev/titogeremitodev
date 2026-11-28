@@ -1,96 +1,90 @@
-<h1 align="center">¡Hola, soy Germán! 👋</h1>
+<div align="center">
+  <a href="https://ger3dman.com"><img src="./assets/hero.svg" width="100%" alt="ger3dman · Germán Martínez Calvente · Software developer · Apps, backends y SaaS"></a>
+</div>
+
+<h2 align="center">Un producto completo tiene siete piezas.<br>Las construyo todas.</h2>
+
 <p align="center">
-  👨‍🏫 Profesor de desarrollo de aplicaciones | 👨‍💻 Desarrollador web | 📚 Creador educativo  
-  <br />
-  Creador de <a href="https://www.titogeremito.com">El Aula de TitoGeremito</a>
+  Soy <b>Germán Martínez Calvente</b>, ingeniero. Construyo productos de software completos:<br>
+  la app, la web, los cobros y la inteligencia artificial. Trabajo desde Granada.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:facc15,100:3b82f6&height=180&section=header&text=Titogeremito%20Profile&fontSize=30&fontColor=ffffff&fontAlign=50" alt="header"/>
+  <a href="https://ger3dman.com/contacto/"><img src="./assets/btn-contacto.svg" height="46" alt="Cuéntame tu proyecto"></a>
+  &nbsp;
+  <a href="https://ger3dman.com"><img src="./assets/btn-web.svg" height="46" alt="ger3dman.com"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ger3dman/"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
 </p>
 
----
+<br>
 
-### 💡 Sobre mí
+<div align="center">
+  <img src="./assets/piezas.svg" width="100%" alt="Las siete piezas de un producto: app para iOS y Android, web y panel de gestión, inteligencia artificial, cobros y suscripciones, servidor, base de datos, y publicación y mantenimiento">
+</div>
 
-- 🎯 Formador en DAM/DAW y divulgador técnico con alma de coach.
-- 💻 Trabajo con **React**, **Node.js**, **JavaScript**, **MySQL** y **MongoDB**.
-- 📚 Autor de ebooks y prácticas educativas con enfoque 100% didáctico.
-- 🔥 Enfocado en crear recursos que combinan código + comunicación + crecimiento personal.
+## Qué puedo construir para ti
+
+Me encargo del producto entero. Tienes un solo responsable del diseño, el desarrollo y la puesta en marcha.
+
+- **Apps para web, iOS y Android.** Una app que tus clientes descargan de las tiendas y usan también desde el navegador. La publico yo y la dejo funcionando.
+- **Plataformas SaaS desde cero.** Productos para varias empresas, con un acceso distinto para cada persona y cobros por suscripción. Listos para vender.
+- **Inteligencia artificial aplicada.** IA que trabaja con los datos de tu negocio. En TotalGains genera rutinas y dietas con los ejercicios y los alimentos de cada entrenador.
+- **Cobros y facturación integrados.** Suscripciones, pagos y facturas dentro del propio producto.
+
+## Productos propios
+
+<a href="https://totalgains.es"><img src="./assets/totalgains.svg" width="100%" alt="TotalGains. Plataforma para entrenadores personales, nutricionistas y gimnasios, con web y apps para iOS y Android. En App Store, Google Play y web, con clientes de pago en España y Argentina."></a>
+
+<a href="https://iliberislex.es"><img src="./assets/iliberislex.svg" width="100%" alt="IliberisLex. Software para despachos de abogados, con una IA que cita los expedientes del despacho y la legislación española. Web publicada."></a>
 
 <p align="center">
-  <a href="https://www.titogeremito.com"><img src="https://img.shields.io/badge/Web-Titogeremito.com-blue?style=for-the-badge&logo=google-chrome"></a>
-  <a href="mailto:titogeremitocoach@gmail.com"><img src="https://img.shields.io/badge/Email-Contáctame-blue?style=for-the-badge&logo=gmail"></a>
-  <a href="https://www.instagram.com/titogeremito"><img src="https://img.shields.io/badge/Instagram-@titogeremito-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://ger3dman.com/proyectos/"><img src="./assets/btn-proyectos.svg" height="46" alt="Ver todos los proyectos"></a>
 </p>
 
----
+## Cómo trabajo
 
-### 🛠️ Tecnologías que utilizo
+1. **Primero entiendo el negocio.** Antes de hablar de tecnología quiero saber quién va a usar el producto y qué tiene que conseguir.
+2. **Propuesta por escrito.** Alcance, plazos y precio cerrados antes de empezar.
+3. **Entregas que se pueden probar.** Ves el producto funcionando en cada etapa.
+4. **Publicación y acompañamiento.** Subo la app a las tiendas y sigo disponible después.
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
-![MySQL](https://img.shields.io/badge/-MySQL-00758F?logo=mysql&logoColor=white&style=flat)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
+## Actividad
 
----
+<div align="center">
+  <img src="./assets/actividad.svg" width="100%" alt="Mi actividad en GitHub en los últimos 12 meses: contribuciones, días activos y mejor racha">
+</div>
 
-### 📘 Últimos ebooks publicados en (<a>https://titogeremito.com/ebooks/</a>)
+## En pocas palabras
 
-- [Artiuculos sobre IT y mas cosas](https://titogeremito.com/articulos/)
-- [Pagina de recursos gratuitos](https://titogeremito.com/regalos/)
+Germán Martínez Calvente (ger3dman) es ingeniero industrial y desarrollador de software en Granada, España. Es el fundador y desarrollador de TotalGains, una plataforma para entrenadores personales, nutricionistas y gimnasios con web y apps para iOS y Android. También desarrolla apps y plataformas a medida y es docente de Formación Profesional en informática.
 
+El código de mis productos y de mis clientes está en repositorios privados. Los repositorios públicos de esta cuenta son ejercicios y material de clase.
 
----
+<details>
+<summary><b>English</b></summary>
+<br>
 
-### 📊 Estadísticas y actividad
+**A complete product has seven parts. I build all of them.**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TitogeremitoDev&show_icons=true&theme=tokyonight" alt="stats" />
-</p>
+I'm Germán Martínez Calvente, an engineer based in Granada, Spain. I take care of the whole product. You get one person responsible for design, development and launch.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TitogeremitoDev&layout=compact&theme=radical&hide_border=true" />
-</p>
+- **Apps for web, iOS and Android.** An app your customers download from the stores and also use from the browser. I publish it and leave it running.
+- **SaaS platforms from scratch.** Products for several companies, with separate access for each person and subscription payments. Ready to sell.
+- **Applied artificial intelligence.** AI that works with your business data. In TotalGains it generates workouts and diets from each trainer's own exercises and foods.
+- **Built-in payments and invoicing.** Subscriptions, payments and invoices inside the product itself.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TitogeremitoDev&style=flat-square&color=blue" alt="visitas perfil"/>
-</p>
+**Own products**
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TitogeremitoDev&theme=react-dark&area=true&hide_border=true" />
-</p>
+- [TotalGains](https://totalgains.es). Platform for personal trainers, nutritionists and gyms, with a web app and apps for iOS and Android. On the App Store, Google Play and the web, with paying customers in Spain and Argentina.
+- [IliberisLex](https://iliberislex.es). Software for law firms, with an AI that cites the firm's own case files and Spanish legislation.
 
----
+[Tell me about your project](https://ger3dman.com/en/contact/) · [ger3dman.com](https://ger3dman.com/en/) · [LinkedIn](https://www.linkedin.com/in/ger3dman/)
 
-### 🏆 Reconocimientos del perfil
+</details>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TitogeremitoDev&theme=darkhub&no-bg=true&no-frame=true&margin-w=15" />
-</p>
----
+<br>
 
-### 🌐 Conecta conmigo
-
-- 🌍 Web: [www.titogeremito.com](https://www.titogeremito.com)
-- 📬 Email: titogeremitocoach@gmail.com
-- 📷 Instagram: [@titogeremito](https://www.instagram.com/titogeremito)
-
----
-
-<table width="100%" border='0'>
-  <tr>
-    <td>
-      <p align="center">
-        Gracias por pasarte por aquí 💛 ¡Sigue creando, compartiendo y creciendo!
-      </p>
-    </td>
-    <td align="right" width="100">
-      <img src="https://titogeremito.com/wp-content/uploads/2025/04/cropped-LogoCentradoComprimido.jpg" width="80" alt="Logo TitoGeremito">
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://ger3dman.com"><img src="./assets/pie.svg" width="100%" alt="ger3dman"></a>
+</div>

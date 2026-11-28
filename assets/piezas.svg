@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 690" width="1200" height="690" role="img" aria-labelledby="pz-t pz-d">
+<title id="pz-t">Las siete piezas de un producto completo</title>
+<desc id="pz-d">1. App para iOS y Android (react native · expo). 2. Web y panel de gestión (next.js). 3. Inteligencia artificial (gemini · rag). 4. Cobros y suscripciones (stripe). 5. Servidor (node.js · typescript). 6. Base de datos (mongodb atlas). 7. Publicación y mantenimiento (app store · google play).</desc>
+<defs>
+<linearGradient id="pz-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#112D4A"/><stop offset=".58" stop-color="#07111D"/><stop offset="1" stop-color="#04080F"/></linearGradient>
+<radialGradient id="pz-luz" cx="82%" cy="0%" r="75%"><stop offset="0" stop-color="#1565FF" stop-opacity=".42"/><stop offset=".55" stop-color="#123A73" stop-opacity=".14"/><stop offset="1" stop-color="#123A73" stop-opacity="0"/></radialGradient>
+<pattern id="pz-puntos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.1" fill="#8FB2EE" opacity=".17"/></pattern>
+<clipPath id="pz-clip"><rect width="1200" height="690" rx="28"/></clipPath>
+
+</defs>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.sans{font-family:Archivo,-apple-system,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif}
+
+@keyframes entra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes fluye{to{stroke-dashoffset:-32}}
+.cable{stroke-dasharray:5 11;animation:fluye 1.1s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.orb{transform-origin:600px 306px;animation:gira 40s linear infinite}
+@keyframes completo{0%,87.5%{opacity:0}90%,96.25%{opacity:.9}100%{opacity:0}}
+.completo{animation:completo 16s linear infinite}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.nucleo{transform-origin:600px 306px;animation:late 4s ease-in-out infinite}
+@keyframes b0{0%,0%{stroke-opacity:.2;stroke:#8FB2EE}1.56%,12.5%{stroke-opacity:1;stroke:#5B9BFF}15.63%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b0{animation:b0 16s linear infinite}
+@keyframes s0{0%,1.25%{stroke:#8FB2EE;stroke-opacity:.16}3.13%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s0{animation:s0 16s linear infinite}
+@keyframes c0{0%,1.25%{opacity:0}1.31%,13.75%{opacity:1}13.81%,100%{opacity:0}}
+.c0{animation:c0 16s linear infinite}
+.n0{animation:entra .6s 0.15s both}
+@keyframes b1{0%,12.5%{stroke-opacity:.2;stroke:#8FB2EE}14.06%,25%{stroke-opacity:1;stroke:#5B9BFF}28.13%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b1{animation:b1 16s linear infinite}
+@keyframes s1{0%,13.75%{stroke:#8FB2EE;stroke-opacity:.16}15.63%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s1{animation:s1 16s linear infinite}
+@keyframes c1{0%,13.75%{opacity:0}13.81%,26.25%{opacity:1}26.31%,100%{opacity:0}}
+.c1{animation:c1 16s linear infinite}
+.n1{animation:entra .6s 0.24s both}
+@keyframes b2{0%,25%{stroke-opacity:.2;stroke:#8FB2EE}26.56%,37.5%{stroke-opacity:1;stroke:#5B9BFF}40.63%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b2{animation:b2 16s linear infinite}
+@keyframes s2{0%,26.25%{stroke:#8FB2EE;stroke-opacity:.16}28.13%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s2{animation:s2 16s linear infinite}
+@keyframes c2{0%,26.25%{opacity:0}26.31%,38.75%{opacity:1}38.81%,100%{opacity:0}}
+.c2{animation:c2 16s linear infinite}
+.n2{animation:entra .6s 0.33s both}
+@keyframes b3{0%,37.5%{stroke-opacity:.2;stroke:#8FB2EE}39.06%,50%{stroke-opacity:1;stroke:#5B9BFF}53.13%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b3{animation:b3 16s linear infinite}
+@keyframes s3{0%,38.75%{stroke:#8FB2EE;stroke-opacity:.16}40.63%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s3{animation:s3 16s linear infinite}
+@keyframes c3{0%,38.75%{opacity:0}38.81%,51.25%{opacity:1}51.31%,100%{opacity:0}}
+.c3{animation:c3 16s linear infinite}
+.n3{animation:entra .6s 0.42s both}
+@keyframes b4{0%,50%{stroke-opacity:.2;stroke:#8FB2EE}51.56%,62.5%{stroke-opacity:1;stroke:#5B9BFF}65.63%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b4{animation:b4 16s linear infinite}
+@keyframes s4{0%,51.25%{stroke:#8FB2EE;stroke-opacity:.16}53.13%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s4{animation:s4 16s linear infinite}
+@keyframes c4{0%,51.25%{opacity:0}51.31%,63.75%{opacity:1}63.81%,100%{opacity:0}}
+.c4{animation:c4 16s linear infinite}
+.n4{animation:entra .6s 0.51s both}
+@keyframes b5{0%,62.5%{stroke-opacity:.2;stroke:#8FB2EE}64.06%,75%{stroke-opacity:1;stroke:#5B9BFF}78.13%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b5{animation:b5 16s linear infinite}
+@keyframes s5{0%,63.75%{stroke:#8FB2EE;stroke-opacity:.16}65.63%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s5{animation:s5 16s linear infinite}
+@keyframes c5{0%,63.75%{opacity:0}63.81%,76.25%{opacity:1}76.31%,100%{opacity:0}}
+.c5{animation:c5 16s linear infinite}
+.n5{animation:entra .6s 0.6s both}
+@keyframes b6{0%,75%{stroke-opacity:.2;stroke:#8FB2EE}76.56%,87.5%{stroke-opacity:1;stroke:#5B9BFF}90.63%,100%{stroke-opacity:.2;stroke:#8FB2EE}}
+.b6{animation:b6 16s linear infinite}
+@keyframes s6{0%,76.25%{stroke:#8FB2EE;stroke-opacity:.16}78.13%,96.25%{stroke:#3FB950;stroke-opacity:1}98.75%,100%{stroke:#8FB2EE;stroke-opacity:.16}}
+.s6{animation:s6 16s linear infinite}
+@keyframes c6{0%,76.25%{opacity:0}76.31%,98.75%{opacity:1}98.81%,100%{opacity:0}}
+.c6{animation:c6 16s linear infinite}
+.n6{animation:entra .6s 0.69s both}
+@keyframes c0x{0%,1.25%{opacity:1}1.31%,98.75%{opacity:0}98.81%,100%{opacity:1}}
+.cx{animation:c0x 16s linear infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#pz-clip)">
+<rect width="1200" height="690" fill="url(#pz-bg)"/>
+<rect width="1200" height="690" fill="url(#pz-luz)"/>
+<rect width="1200" height="690" fill="url(#pz-puntos)"/>
+
+<g fill="none" stroke="#8FB2EE" stroke-opacity="0.4" stroke-width="2" stroke-linecap="square">
+<path d="M26 48 V26 H48"/><path d="M1152 26 H1174 V48"/><path d="M1174 642 V664 H1152"/><path d="M48 664 H26 V642"/>
+</g>
+<text class="mono" x="56" y="66" font-size="15" letter-spacing="4" fill="#8FB2EE">// LAS SIETE PIEZAS DE UN PRODUCTO</text>
+<text class="mono" x="1144" y="66" font-size="15" letter-spacing="4" text-anchor="end" fill="#7F93AD">DE LA IDEA A LAS TIENDAS</text>
+<path id="p-c0" class="cable" d="M440 165 C486 165 502.8 199.69 548.8 199.69" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="1.9s" begin="-0s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c0" href="#p-c0"/></animateMotion></circle>
+<path id="p-c1" class="cable" d="M440 306 C486 306 438.96 279.74 484.96 279.74" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="2.25s" begin="-0.4s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c1" href="#p-c1"/></animateMotion></circle>
+<path id="p-c2" class="cable" d="M440 447 C486 447 461.74 379.57 507.74 379.57" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="2.6s" begin="-0.8s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c2" href="#p-c2"/></animateMotion></circle>
+<path id="p-c3" class="cable" d="M760 165 C714 165 697.2 199.69 651.2 199.69" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="1.9s" begin="-1.2s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c3" href="#p-c3"/></animateMotion></circle>
+<path id="p-c4" class="cable" d="M760 306 C714 306 761.04 279.74 715.04 279.74" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="2.25s" begin="-1.6s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c4" href="#p-c4"/></animateMotion></circle>
+<path id="p-c5" class="cable" d="M760 447 C714 447 738.26 379.57 692.26 379.57" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="2.6s" begin="-2s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c5" href="#p-c5"/></animateMotion></circle>
+<path id="p-c6" class="cable" d="M600 544 V424" fill="none" stroke="#5B9BFF" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#3FB950"><animateMotion dur="1.9s" begin="-2.4s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#p-c6" href="#p-c6"/></animateMotion></circle>
+
+<g class="orb"><circle cx="600" cy="306" r="118" fill="none" stroke="#8FB2EE" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 9"/></g>
+<circle class="completo" cx="600" cy="306" r="130" fill="none" stroke="#3FB950" stroke-width="2" opacity="0"/>
+<path class="s0" d="M524.85 234.11 A104 104 0 0 1 590.65 202.42" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s1" d="M496.94 319.94 A104 104 0 0 1 513.19 248.73" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s2" d="M546.64 395.27 A104 104 0 0 1 501.1 338.16" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s3" d="M609.35 202.42 A104 104 0 0 1 675.15 234.11" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s4" d="M686.81 248.73 A104 104 0 0 1 703.06 319.94" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s5" d="M698.9 338.16 A104 104 0 0 1 653.36 395.27" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<path class="s6" d="M636.52 403.38 A104 104 0 0 1 563.48 403.38" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+
+<g class="nucleo">
+<circle cx="600" cy="306" r="88" fill="#06101C" stroke="#5B9BFF" stroke-opacity=".35" stroke-width="1.5"/>
+<rect x="552" y="258" width="96" height="96" rx="26.88" fill="#1565FF"/>
+<g transform="translate(552 258) scale(0.96) translate(-10 -10)" fill="none" stroke="#0A0E15">
+<path class=" 1" pathLength="100" d="M86 60 A26 26 0 1 1 76.01 39.51" stroke-width="13"/>
+<path class=" 2" pathLength="100" d="M56 60 H86" stroke-width="14"/>
+</g>
+</g>
+<g class="mono" text-anchor="middle" font-size="15" letter-spacing="3" font-weight="700" fill="#3FB950">
+<text class="cx" x="600" y="168">00 / 07</text><text class="c0" x="600" y="168" opacity="0">01 / 07</text><text class="c1" x="600" y="168" opacity="0">02 / 07</text><text class="c2" x="600" y="168" opacity="0">03 / 07</text><text class="c3" x="600" y="168" opacity="0">04 / 07</text><text class="c4" x="600" y="168" opacity="0">05 / 07</text><text class="c5" x="600" y="168" opacity="0">06 / 07</text><text class="c6" x="600" y="168" opacity="0">07 / 07</text>
+</g>
+<text class="mono" x="600" y="144" font-size="13" letter-spacing="4" text-anchor="middle" fill="#7F93AD">TU PRODUCTO</text>
+<g class="n0">
+<rect class="b0" x="40" y="104" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="40" y="126" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="64" y="141" font-size="16" font-weight="700" fill="#5B9BFF">01</text>
+<text class="mono" x="418" y="140" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">REACT NATIVE · EXPO</text>
+<text class="sans" x="64" y="180" font-size="25" font-weight="700" fill="#FFFFFF">App para iOS y Android</text>
+<text class="sans" x="64" y="207" font-size="17" fill="#A9B8CC">La que tus clientes descargan.</text>
+</g>
+<g class="n1">
+<rect class="b1" x="40" y="245" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="40" y="267" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="64" y="282" font-size="16" font-weight="700" fill="#5B9BFF">02</text>
+<text class="mono" x="418" y="281" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">NEXT.JS</text>
+<text class="sans" x="64" y="321" font-size="25" font-weight="700" fill="#FFFFFF">Web y panel de gestión</text>
+<text class="sans" x="64" y="348" font-size="17" fill="#A9B8CC">Tu negocio desde el navegador.</text>
+</g>
+<g class="n2">
+<rect class="b2" x="40" y="386" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="40" y="408" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="64" y="423" font-size="16" font-weight="700" fill="#5B9BFF">03</text>
+<text class="mono" x="418" y="422" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">GEMINI · RAG</text>
+<text class="sans" x="64" y="462" font-size="25" font-weight="700" fill="#FFFFFF">Inteligencia artificial</text>
+<text class="sans" x="64" y="489" font-size="17" fill="#A9B8CC">Trabaja con tus propios datos.</text>
+</g>
+<g class="n3">
+<rect class="b3" x="760" y="104" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="760" y="126" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="784" y="141" font-size="16" font-weight="700" fill="#5B9BFF">04</text>
+<text class="mono" x="1138" y="140" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">STRIPE</text>
+<text class="sans" x="784" y="180" font-size="25" font-weight="700" fill="#FFFFFF">Cobros y suscripciones</text>
+<text class="sans" x="784" y="207" font-size="17" fill="#A9B8CC">Pagos que se repiten solos.</text>
+</g>
+<g class="n4">
+<rect class="b4" x="760" y="245" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="760" y="267" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="784" y="282" font-size="16" font-weight="700" fill="#5B9BFF">05</text>
+<text class="mono" x="1138" y="281" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">NODE.JS · TYPESCRIPT</text>
+<text class="sans" x="784" y="321" font-size="25" font-weight="700" fill="#FFFFFF">Servidor</text>
+<text class="sans" x="784" y="348" font-size="17" fill="#A9B8CC">La lógica y el aviso si algo falla.</text>
+</g>
+<g class="n5">
+<rect class="b5" x="760" y="386" width="400" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="760" y="408" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="784" y="423" font-size="16" font-weight="700" fill="#5B9BFF">06</text>
+<text class="mono" x="1138" y="422" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">MONGODB ATLAS</text>
+<text class="sans" x="784" y="462" font-size="25" font-weight="700" fill="#FFFFFF">Base de datos</text>
+<text class="sans" x="784" y="489" font-size="17" fill="#A9B8CC">Los datos de cada empresa, separados.</text>
+</g>
+<g class="n6">
+<rect class="b6" x="380" y="544" width="440" height="122" rx="16" fill="#0A1B30" fill-opacity=".78" stroke="#8FB2EE" stroke-opacity=".2" stroke-width="1.5"/>
+<rect x="380" y="566" width="4" height="78" rx="2" fill="#1565FF"/>
+<text class="mono" x="404" y="581" font-size="16" font-weight="700" fill="#5B9BFF">07</text>
+<text class="mono" x="798" y="580" font-size="13.5" letter-spacing="1.5" text-anchor="end" fill="#3FB950">APP STORE · GOOGLE PLAY</text>
+<text class="sans" x="404" y="620" font-size="25" font-weight="700" fill="#FFFFFF">Publicación y mantenimiento</text>
+<text class="sans" x="404" y="647" font-size="17" fill="#A9B8CC">En las tiendas y siempre al día.</text>
+</g>
+
+
+</g>
+<rect x=".75" y=".75" width="1198.5" height="688.5" rx="28" fill="none" stroke="#8FB2EE" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>
