@@ -7,7 +7,6 @@ import { C, marco, esquinas, n } from './base.mjs';
 
 const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
 const NIVEL = ['', '#17449B', '#1565FF', '#5B9BFF', '#C5DBFF'];
-const nivel = (c) => (c <= 0 ? 0 : c === 1 ? 1 : c <= 3 ? 2 : c <= 7 ? 3 : 4);
 const dia = (iso) => new Date(iso + 'T00:00:00Z');
 
 // dias: [{ date: 'AAAA-MM-DD', count: número }] en orden, un año entero
@@ -17,6 +16,12 @@ export function actividad(dias, { movil = false } = {}) {
   const col = (i) => Math.floor((i + primero) / 7);
   const fila = (i) => (i + primero) % 7;
   const columnas = col(dias.length - 1) + 1;
+
+  // La intensidad de cada día se reparte en cuatro tramos según tus propios números, para que el mapa conserve matices.
+  const positivos = dias.map((d) => d.count).filter((c) => c > 0).sort((a, b) => a - b);
+  const corte = (p) => (positivos.length ? positivos[Math.min(positivos.length - 1, Math.floor(p * positivos.length))] : 1);
+  const cortes = [corte(0.25), corte(0.5), corte(0.75)];
+  const nivel = (c) => (c <= 0 ? 0 : c <= cortes[0] ? 1 : c <= cortes[1] ? 2 : c <= cortes[2] ? 3 : 4);
 
   const total = dias.reduce((a, d) => a + d.count, 0);
   const activos = dias.filter((d) => d.count > 0).length;
@@ -44,7 +49,9 @@ export function actividad(dias, { movil = false } = {}) {
 
   // tendencia semanal
   const GX = movil ? 30 : 800, GY = movil ? 176 : 92, GW = movil ? 540 : 344, GH = movil ? 52 : 74, tope = Math.max(...semanas, 1);
-  const pts = semanas.map((v, i) => [n(GX + (i / (columnas - 1)) * GW), n(GY + GH - (v / tope) * GH)]);
+  // la semana en curso solo entra en la línea cuando está completa, para que no parezca una caída
+  const cerradas = fila(dias.length - 1) < 6 ? semanas.slice(0, -1) : semanas;
+  const pts = cerradas.map((v, i) => [n(GX + (i / (cerradas.length - 1)) * GW), n(GY + GH - (v / tope) * GH)]);
   const linea = pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ');
   const [fx, fy] = pts.at(-1);
 
