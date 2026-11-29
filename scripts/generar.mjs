@@ -9,6 +9,7 @@ import { ficha } from './ficha.mjs';
 import { vitrina } from './producto.mjs';
 import { boton, pie } from './extras.mjs';
 import { mapa, codigo } from './tecnologias.mjs';
+import { colaboraciones } from './colaboraciones.mjs';
 
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 fs.mkdirSync(path.join(RAIZ, 'assets', 'm'), { recursive: true });
@@ -44,6 +45,7 @@ doble('iliberislex-capturas.svg', (movil) => vitrina({
   pc: { fichero: 'p-iliberislex.webp' }, moviles: [{ fichero: 'm-iliberis-app.webp', w: 390, h: 844 }],
   rotuloPc: 'EN EL ORDENADOR · LA WEB DEL PRODUCTO', rotuloMovil: 'EN EL MÓVIL · LA APP',
 }));
+doble('colaboraciones.svg', (movil) => colaboraciones({ movil }));
 doble('tecnologias.svg', (movil) => mapa({ movil }));
 doble('codigo.svg', (movil) => codigo({ movil }));
 guardar('btn-contacto.svg', boton({ id: 'b1', texto: 'Cuéntame tu proyecto', w: 300, primario: true }));

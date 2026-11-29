@@ -65,6 +65,19 @@
   <a href="https://ger3dman.com/proyectos/"><img src="./assets/btn-proyectos.svg" height="46" alt="Ver todos los proyectos"></a>
 </p>
 
+## Colaboraciones y trabajo a medida
+
+<div align="center">
+  <a href="https://ger3dman.com/proyectos/">
+  <picture>
+    <source media="(max-width: 768px)" srcset="./assets/m/colaboraciones.svg">
+    <img src="./assets/colaboraciones.svg" width="100%" alt="Colaboraciones y trabajo a medida: SimCliCS, simulación clínica digital en colaboración con la Universidad de Granada (campus de Melilla); una app de nutrición a medida; software de gestión para clínicas dentales; y webs para Equilibrio by Lorena Escalona, AL Servicios Jurídicos y Chamoteam">
+  </picture>
+  </a>
+</div>
+
+**SimCliCS**, en colaboración con la **Universidad de Granada** (campus de Melilla): simulación clínica digital para el alumnado de Ciencias de la Salud. Es un Proyecto de Innovación Docente.
+
 ## Qué puedo construir para ti
 
 Me encargo del producto entero. Tienes un solo responsable del diseño, el desarrollo y la puesta en marcha.
@@ -146,6 +159,10 @@ I'm Germán Martínez Calvente, an engineer based in Granada, Spain. I take care
 
 - [TotalGains](https://totalgains.es). Platform for personal trainers, nutritionists and gyms, with a web app and apps for iOS and Android. On the App Store, Google Play and the web, with paying customers in Spain and Argentina.
 - [IliberisLex](https://iliberislex.es). Software for law firms, with an AI that cites the firm's own case files and Spanish legislation.
+
+**Collaborations**
+
+- SimCliCS, in collaboration with the University of Granada, Melilla campus. Digital clinical simulation: Health Sciences students work through clinical cases on their phones, and every decision changes what happens next. A Teaching Innovation Project.
 
 [Tell me about your project](https://ger3dman.com/en/contact/) · [ger3dman.com](https://ger3dman.com/en/) · [LinkedIn](https://www.linkedin.com/in/ger3dman/)
 

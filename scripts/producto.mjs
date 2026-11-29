@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { C, marco, esquinas, n, esc } from './base.mjs';
 
 const CAPTURAS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'capturas');
-const datos = (fichero) => 'data:image/webp;base64,' + fs.readFileSync(path.join(CAPTURAS, fichero)).toString('base64');
+export const datos = (fichero) => 'data:image/webp;base64,' + fs.readFileSync(path.join(CAPTURAS, fichero)).toString('base64');
 
 export function vitrina({ id, nombre, acento, direccion, pc, moviles, rotuloPc, rotuloMovil, estado = '', movil = false }) {
   const W = movil ? 600 : 1200;
