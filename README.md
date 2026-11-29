@@ -117,11 +117,11 @@ Me encargo del producto entero. Tienes un solo responsable del diseño, el desar
 <div align="center">
   <picture>
     <source media="(max-width: 768px)" srcset="./assets/m/actividad.svg">
-    <img src="./assets/actividad.svg" width="100%" alt="Mi actividad pública en GitHub en los últimos 12 meses: contribuciones, días activos y mejor racha">
+    <img src="./assets/actividad.svg" width="100%" alt="Mi actividad en GitHub en los últimos 12 meses: contribuciones, días activos y mejor racha">
   </picture>
 </div>
 
-<sub>Solo cuenta la actividad pública. El código de mis productos y de mis clientes está en repositorios privados.</sub>
+<sub>Incluye mi trabajo en repositorios privados, donde está el código de mis productos y de mis clientes.</sub>
 
 <details>
 <summary><b>Cómo trabajo</b></summary>
