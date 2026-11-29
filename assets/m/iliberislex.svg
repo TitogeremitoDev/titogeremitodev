@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 413" width="600" height="413" role="img" aria-labelledby="il-t il-d">
+<title id="il-t">IliberisLex · Producto propio</title>
+<desc id="il-d">Software para despachos de abogados, con una IA que cita los expedientes del despacho y la legislación española. Web publicada. React Native (Expo) · Next.js · Node.js · MongoDB Atlas.</desc>
+<defs>
+<linearGradient id="il-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#112D4A"/><stop offset=".58" stop-color="#07111D"/><stop offset="1" stop-color="#04080F"/></linearGradient>
+<radialGradient id="il-luz" cx="82%" cy="0%" r="75%"><stop offset="0" stop-color="#8B7CF6" stop-opacity=".42"/><stop offset=".55" stop-color="#123A73" stop-opacity=".14"/><stop offset="1" stop-color="#123A73" stop-opacity="0"/></radialGradient>
+<pattern id="il-puntos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.1" fill="#8FB2EE" opacity=".17"/></pattern>
+<clipPath id="il-clip"><rect width="600" height="413" rx="28"/></clipPath>
+<linearGradient id="il-luz2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B7CF6" stop-opacity="0"/><stop offset=".5" stop-color="#8B7CF6" stop-opacity="1"/><stop offset="1" stop-color="#8B7CF6" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.sans{font-family:Archivo,-apple-system,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif}
+
+@keyframes entra{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.e1{animation:entra .6s .1s both}.e2{animation:entra .6s .25s both}.e3{animation:entra .6s .4s both}.e4{animation:entra .6s .55s both}
+@keyframes gira{to{transform:rotate(360deg)}}
+.orb{transform-origin:508px 98px;animation:gira 30s linear infinite}
+@keyframes late{0%,100%{opacity:1}50%{opacity:.3}}
+.late{animation:late 2s ease-in-out infinite}
+@keyframes luz{from{transform:translateX(-320px)}to{transform:translateX(620px)}}
+.luz{animation:luz 5.5s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes t0{0%,5.56%{stroke-opacity:.5}8.33%{stroke-opacity:1;stroke:#FFFFFF}15.56%,100%{stroke-opacity:.5}}
+.t0{animation:t0 9s linear infinite}
+@keyframes t1{0%,9.44%{stroke-opacity:.5}12.22%{stroke-opacity:1;stroke:#FFFFFF}19.44%,100%{stroke-opacity:.5}}
+.t1{animation:t1 9s linear infinite}
+@keyframes t2{0%,13.33%{stroke-opacity:.5}16.11%{stroke-opacity:1;stroke:#FFFFFF}23.33%,100%{stroke-opacity:.5}}
+.t2{animation:t2 9s linear infinite}
+@keyframes t4{0%,21.11%{stroke-opacity:.5}23.89%{stroke-opacity:1;stroke:#FFFFFF}31.11%,100%{stroke-opacity:.5}}
+.t4{animation:t4 9s linear infinite}
+@keyframes t5{0%,25%{stroke-opacity:.5}27.78%{stroke-opacity:1;stroke:#FFFFFF}35%,100%{stroke-opacity:.5}}
+.t5{animation:t5 9s linear infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#il-clip)">
+<rect width="600" height="413" fill="url(#il-bg)"/>
+<rect width="600" height="413" fill="url(#il-luz)"/>
+<rect width="600" height="413" fill="url(#il-puntos)"/>
+
+<rect class="luz" x="0" y="0" width="300" height="3" fill="url(#il-luz2)"/>
+<g fill="none" stroke="#8B7CF6" stroke-opacity="0.55" stroke-width="2" stroke-linecap="square">
+<path d="M22 40 V22 H40"/><path d="M560 22 H578 V40"/><path d="M578 373 V391 H560"/><path d="M40 391 H22 V373"/>
+</g>
+<g class="e1"><rect x="34" y="52" width="9" height="9" fill="#8B7CF6"/><text class="mono" x="54" y="62" font-size="14" letter-spacing="3.5" fill="#8B7CF6">PRODUCTO PROPIO</text></g>
+<text class="sans e2" x="32" y="126" font-size="46" font-weight="800" fill="#FFFFFF">IliberisLex</text>
+<g class="sans e3" font-size="19.5" fill="#C9D4E3"><text x="34" y="176">Software para despachos de abogados,</text><text x="34" y="203">con una IA que cita los expedientes</text><text x="34" y="230">del despacho y la legislación española.</text></g>
+<g class="e4"><circle class="late" cx="40" cy="273" r="5" fill="#3FB950"/><text class="sans" x="56" y="279" font-size="16.5" fill="#E6EDF3">Web publicada.</text><text class="mono" x="34" y="325" font-size="13.5" fill="#7F93AD">React Native (Expo) · Next.js</text><text class="mono" x="34" y="345" font-size="13.5" fill="#7F93AD">Node.js · MongoDB Atlas</text></g>
+
+<g class="orb"><circle cx="508" cy="98" r="68" fill="none" stroke="#8B7CF6" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 9"/></g>
+<path class="t0" d="M512.41 46.19 A52 52 0 0 1 545.76 62.24" fill="none" stroke="#8B7CF6" stroke-opacity="0.5" stroke-width="10"/>
+<path d="M512.41 46.19 A52 52 0 0 1 545.76 62.24" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-opacity=".55"/>
+<path class="t1" d="M551.26 69.15 A52 52 0 0 1 559.5 105.23" fill="none" stroke="#8B7CF6" stroke-opacity="0.5" stroke-width="10"/>
+<path d="M551.26 69.15 A52 52 0 0 1 559.5 105.23" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-opacity=".55"/>
+<path class="t2" d="M557.53 113.83 A52 52 0 0 1 534.46 142.77" fill="none" stroke="#8B7CF6" stroke-opacity="0.5" stroke-width="10"/>
+<path d="M557.53 113.83 A52 52 0 0 1 534.46 142.77" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-opacity=".55"/>
+<path  d="M526.5 146.6 A52 52 0 0 1 489.5 146.6" fill="none" stroke="#8FB2EE" stroke-opacity="0.14" stroke-width="10"/>
+<path class="t4" d="M481.54 142.77 A52 52 0 0 1 458.47 113.83" fill="none" stroke="#8B7CF6" stroke-opacity="0.5" stroke-width="10"/>
+<path d="M481.54 142.77 A52 52 0 0 1 458.47 113.83" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-opacity=".55"/>
+<path class="t5" d="M456.5 105.23 A52 52 0 0 1 464.74 69.15" fill="none" stroke="#8B7CF6" stroke-opacity="0.5" stroke-width="10"/>
+<path d="M456.5 105.23 A52 52 0 0 1 464.74 69.15" fill="none" stroke="#8B7CF6" stroke-width="10" stroke-opacity=".55"/>
+<path  d="M470.24 62.24 A52 52 0 0 1 503.59 46.19" fill="none" stroke="#8FB2EE" stroke-opacity="0.14" stroke-width="10"/>
+
+<text class="mono" x="508" y="104" font-size="25" font-weight="700" text-anchor="middle" fill="#FFFFFF">5/7</text>
+<text class="mono" x="508" y="121" font-size="9.5" letter-spacing="2" text-anchor="middle" fill="#7F93AD">PIEZAS</text>
+<text class="mono" x="300" y="387" font-size="16" letter-spacing="1" text-anchor="middle" fill="#8B7CF6">iliberislex.es ↗</text>
+
+</g>
+<rect x=".75" y=".75" width="598.5" height="411.5" rx="28" fill="none" stroke="#8FB2EE" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>

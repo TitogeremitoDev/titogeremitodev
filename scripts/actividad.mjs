@@ -11,8 +11,8 @@ const nivel = (c) => (c <= 0 ? 0 : c === 1 ? 1 : c <= 3 ? 2 : c <= 7 ? 3 : 4);
 const dia = (iso) => new Date(iso + 'T00:00:00Z');
 
 // dias: [{ date: 'AAAA-MM-DD', count: número }] en orden, un año entero
-export function actividad(dias) {
-  const W = 1200, H = 410, PASO = 19.5, LADO = 15, X0 = 84, Y0 = 208;
+export function actividad(dias, { movil = false } = {}) {
+  const W = movil ? 600 : 1200, H = movil ? 404 : 410, PASO = movil ? 10.2 : 19.5, LADO = movil ? 7.8 : 15, X0 = movil ? 30 : 84, Y0 = movil ? 268 : 208;
   const primero = dia(dias[0].date).getUTCDay();
   const col = (i) => Math.floor((i + primero) / 7);
   const fila = (i) => (i + primero) % 7;
@@ -31,7 +31,7 @@ export function actividad(dias) {
   for (let c = 0; c < columnas; c++) retardos += `.w${c}{animation-delay:${n(0.25 + c * 0.028)}s}`;
   dias.forEach((d, i) => {
     const nv = nivel(d.count);
-    celdas += `<rect class="k w${col(i)}" x="${n(X0 + col(i) * PASO)}" y="${n(Y0 + fila(i) * PASO)}" width="${LADO}" height="${LADO}" rx="3.5" ${nv ? `fill="${NIVEL[nv]}"` : `fill="${C.linea}" fill-opacity=".09"`}/>`;
+    celdas += `<rect class="k w${col(i)}" x="${n(X0 + col(i) * PASO)}" y="${n(Y0 + fila(i) * PASO)}" width="${LADO}" height="${LADO}" rx="${movil ? 2 : 3.5}" ${nv ? `fill="${NIVEL[nv]}"` : `fill="${C.linea}" fill-opacity=".09"`}/>`;
   });
   const u = dias.length - 1;
   const hoy = `<rect class="hoy" x="${n(X0 + col(u) * PASO - 2.5)}" y="${n(Y0 + fila(u) * PASO - 2.5)}" width="${LADO + 5}" height="${LADO + 5}" rx="5.5" fill="none" stroke="${C.verde}" stroke-width="2"/>`;
@@ -39,18 +39,20 @@ export function actividad(dias) {
   // meses bajo el mapa
   let meses = '', ultima = -9;
   dias.forEach((d, i) => {
-    if (d.date.endsWith('-01') && col(i) - ultima >= 3) { ultima = col(i); meses += `<text x="${n(X0 + col(i) * PASO)}" y="${Y0 + 7 * PASO + 20}">${MESES[+d.date.slice(5, 7) - 1]}</text>`; }
+    if (d.date.endsWith('-01') && col(i) - ultima >= (movil ? 4 : 3)) { ultima = col(i); meses += `<text x="${n(X0 + col(i) * PASO)}" y="${n(Y0 + 7 * PASO + (movil ? 14 : 20))}">${MESES[+d.date.slice(5, 7) - 1]}</text>`; }
   });
 
   // tendencia semanal
-  const GX = 800, GY = 92, GW = 344, GH = 74, tope = Math.max(...semanas, 1);
+  const GX = movil ? 30 : 800, GY = movil ? 176 : 92, GW = movil ? 540 : 344, GH = movil ? 52 : 74, tope = Math.max(...semanas, 1);
   const pts = semanas.map((v, i) => [n(GX + (i / (columnas - 1)) * GW), n(GY + GH - (v / tope) * GH)]);
   const linea = pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ');
   const [fx, fy] = pts.at(-1);
 
   const f = dia(dias.at(-1).date);
   const fecha = `${f.getUTCDate()} ${MESES[f.getUTCMonth()]} ${f.getUTCFullYear()}`;
-  const dato = (x, valor, rotulo) => `<text x="${x}" y="150" font-size="50" font-weight="700" fill="${C.blanco}">${valor}</text><text x="${x + 2}" y="176" font-size="13" letter-spacing="2.5" fill="${C.gris}">${rotulo}</text>`;
+  const dato = (x, valor, rotulo) => movil
+    ? `<text x="${x}" y="128" font-size="38" font-weight="700" fill="${C.blanco}">${valor}</text><text x="${x + 1}" y="150" font-size="11.5" letter-spacing="1.5" fill="${C.gris}">${rotulo}</text>`
+    : `<text x="${x}" y="150" font-size="50" font-weight="700" fill="${C.blanco}">${valor}</text><text x="${x + 2}" y="176" font-size="13" letter-spacing="2.5" fill="${C.gris}">${rotulo}</text>`;
 
   const estilos = `
 @keyframes nace{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
@@ -75,16 +77,16 @@ ${retardos}
   const cuerpo = `
 ${esquinas({ w: W, h: H })}
 <g class="mono">
-<text class="e" x="56" y="66" font-size="15" letter-spacing="4" fill="${C.linea}">// ACTIVIDAD EN GITHUB · ÚLTIMOS 12 MESES</text>
-<text class="e" x="${W - 56}" y="66" font-size="13" letter-spacing="3" text-anchor="end" fill="${C.gris}">ACTUALIZADO ${fecha}</text>
-<g class="e">${dato(56, total, 'CONTRIBUCIONES')}${dato(300, activos, 'DÍAS ACTIVOS')}${dato(524, mejor, 'MEJOR RACHA · DÍAS')}</g>
-<g font-size="12.5" letter-spacing="2" fill="${C.gris}">${meses}</g>
+<text class="e" x="${movil ? 30 : 56}" y="${movil ? 58 : 66}" font-size="${movil ? 13.5 : 15}" letter-spacing="${movil ? 3 : 4}" fill="${C.linea}">${movil ? '// ACTIVIDAD EN GITHUB · 12 MESES' : '// ACTIVIDAD EN GITHUB · ÚLTIMOS 12 MESES'}</text>
+<text class="e" x="${W - (movil ? 30 : 56)}" y="${movil ? H - 22 : 66}" font-size="${movil ? 11.5 : 13}" letter-spacing="${movil ? 2 : 3}" text-anchor="end" fill="${C.gris}">ACTUALIZADO ${fecha}</text>
+<g class="e">${movil ? dato(30, total, 'CONTRIBUCIONES') + dato(222, activos, 'DÍAS ACTIVOS') + dato(398, mejor, 'MEJOR RACHA · DÍAS') : dato(56, total, 'CONTRIBUCIONES') + dato(300, activos, 'DÍAS ACTIVOS') + dato(524, mejor, 'MEJOR RACHA · DÍAS')}</g>
+<g font-size="${movil ? 10.5 : 12.5}" letter-spacing="${movil ? 1 : 2}" fill="${C.gris}">${meses}</g>
 </g>
 <path class="area" d="${linea} L${GX + GW} ${GY + GH} L${GX} ${GY + GH} Z" fill="url(#ac-area)"/>
 <line x1="${GX}" y1="${GY + GH}" x2="${GX + GW}" y2="${GY + GH}" stroke="${C.linea}" stroke-opacity=".25"/>
 <path class="tr" pathLength="100" d="${linea}" fill="none" stroke="${C.azulClaro}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle class="onda" cx="${fx}" cy="${fy}" r="5" fill="${C.verde}"/><circle class="area" cx="${fx}" cy="${fy}" r="5" fill="${C.verde}"/>
-<text class="mono e" x="${GX}" y="${GY + GH + 20}" font-size="12" letter-spacing="2" fill="${C.gris}">CONTRIBUCIONES POR SEMANA</text>
+${movil ? '' : `<text class="mono e" x="${GX}" y="${GY + GH + 20}" font-size="12" letter-spacing="2" fill="${C.gris}">CONTRIBUCIONES POR SEMANA</text>`}
 ${celdas}
 ${hoy}
 <g clip-path="url(#ac-mapa)"><rect class="haz" x="${X0 - 4}" y="${Y0 - 4}" width="120" height="${n(7 * PASO + 4)}" fill="url(#ac-haz)"/></g>
@@ -112,5 +114,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dias = origen ? JSON.parse(fs.readFileSync(origen, 'utf8')) : await pedir(process.env.LOGIN || 'TitogeremitoDev', process.env.GITHUB_TOKEN);
   if (!Array.isArray(dias) || dias.length < 300) throw new Error('Datos incompletos: no se toca el gráfico');
   fs.writeFileSync(path.join(RAIZ, 'assets', 'actividad.svg'), actividad(dias));
-  console.log('✓ actividad.svg', dias.length, 'días');
+  fs.mkdirSync(path.join(RAIZ, 'assets', 'm'), { recursive: true });
+  fs.writeFileSync(path.join(RAIZ, 'assets', 'm', 'actividad.svg'), actividad(dias, { movil: true }));   // versión para móvil
+  console.log('✓ actividad.svg y m/actividad.svg', dias.length, 'días');
 }

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 560" width="600" height="560" role="img" aria-labelledby="h-t h-d">
+<title id="h-t">ger3dman · Germán Martínez Calvente</title>
+<desc id="h-d">Software developer. Apps, backends y SaaS. Granada, España.</desc>
+<defs>
+<linearGradient id="h-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#112D4A"/><stop offset=".58" stop-color="#07111D"/><stop offset="1" stop-color="#04080F"/></linearGradient>
+<radialGradient id="h-luz" cx="82%" cy="0%" r="75%"><stop offset="0" stop-color="#1565FF" stop-opacity=".42"/><stop offset=".55" stop-color="#123A73" stop-opacity=".14"/><stop offset="1" stop-color="#123A73" stop-opacity="0"/></radialGradient>
+<pattern id="h-puntos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.1" fill="#8FB2EE" opacity=".17"/></pattern>
+<clipPath id="h-clip"><rect width="600" height="560" rx="28"/></clipPath>
+
+<linearGradient id="h-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B9BFF" stop-opacity="0"/><stop offset=".5" stop-color="#5B9BFF" stop-opacity=".1"/><stop offset="1" stop-color="#5B9BFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="h-dato" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8FB2EE" stop-opacity="0"/><stop offset="1" stop-color="#8FB2EE" stop-opacity=".9"/></linearGradient>
+<linearGradient id="h-sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="h-halo"><stop offset="0" stop-color="#1565FF" stop-opacity=".5"/><stop offset="1" stop-color="#1565FF" stop-opacity="0"/></radialGradient>
+<clipPath id="h-tile"><rect x="225" y="97" width="150" height="150" rx="42"/></clipPath>
+<linearGradient id="h-cola" gradientUnits="userSpaceOnUse" x1="300" y1="65.44" x2="213.6" y2="100"><stop offset="0" stop-color="#3FB950" stop-opacity=".9"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+
+</defs>
+<style>
+.mono{font-family:ui-monospace,'SFMono-Regular','JetBrains Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.sans{font-family:Archivo,-apple-system,'Segoe UI',Helvetica,Arial,'Liberation Sans','DejaVu Sans',sans-serif}
+
+@keyframes l0{0%,4.38%{opacity:0}4.39%,94.31%{opacity:1}94.32%,100%{opacity:0}}
+.l0{animation:l0 16s linear infinite}
+@keyframes l1{0%,5.19%{opacity:0}5.2%,93.88%{opacity:1}93.89%,100%{opacity:0}}
+.l1{animation:l1 16s linear infinite}
+@keyframes l2{0%,6%{opacity:0}6.01%,93.44%{opacity:1}93.45%,100%{opacity:0}}
+.l2{animation:l2 16s linear infinite}
+@keyframes l3{0%,6.81%{opacity:0}6.82%,93%{opacity:1}93.01%,100%{opacity:0}}
+.l3{animation:l3 16s linear infinite}
+@keyframes l4{0%,7.63%{opacity:0}7.64%,92.56%{opacity:1}92.57%,100%{opacity:0}}
+.l4{animation:l4 16s linear infinite}
+@keyframes l5{0%,8.44%{opacity:0}8.45%,92.13%{opacity:1}92.14%,100%{opacity:0}}
+.l5{animation:l5 16s linear infinite}
+@keyframes l6{0%,9.25%{opacity:0}9.26%,91.69%{opacity:1}91.7%,100%{opacity:0}}
+.l6{animation:l6 16s linear infinite}
+@keyframes l7{0%,10.06%{opacity:0}10.07%,91.25%{opacity:1}91.26%,100%{opacity:0}}
+.l7{animation:l7 16s linear infinite}
+@keyframes cur{0%,4.37%{transform:translateX(0px)}4.38%,5.18%{transform:translateX(40px)}5.19%,5.99%{transform:translateX(80px)}6%,6.8%{transform:translateX(120px)}6.81%,7.62%{transform:translateX(160px)}7.63%,8.43%{transform:translateX(200px)}8.44%,9.24%{transform:translateX(240px)}9.25%,10.05%{transform:translateX(280px)}10.06%,91.24%{transform:translateX(320px)}91.25%,91.68%{transform:translateX(280px)}91.69%,92.12%{transform:translateX(240px)}92.13%,92.55%{transform:translateX(200px)}92.56%,92.99%{transform:translateX(160px)}93%,93.43%{transform:translateX(120px)}93.44%,93.87%{transform:translateX(80px)}93.88%,94.3%{transform:translateX(40px)}94.31%,100%{transform:translateX(0px)}}
+.cur{animation:cur 16s linear infinite,parp 1.05s steps(1) infinite}
+@keyframes parp{0%,55%{fill-opacity:1}56%,100%{fill-opacity:.15}}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.e1{animation:entra .7s .15s both}.e2{animation:entra .7s 1.9s both}.e3{animation:entra .7s 2.15s both}.e4{animation:entra .7s 2.5s both}
+@keyframes raya{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.raya{transform-origin:98px 0;animation:raya .8s 1.75s cubic-bezier(.2,.8,.2,1) both}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes giraInv{to{transform:rotate(-360deg)}}
+.orb{transform-origin:300px 172px}
+.o1{animation:gira 9s linear infinite}.o2{animation:giraInv 26s linear infinite}.o3{animation:gira 70s linear infinite}.o4{animation:giraInv 15s linear infinite}
+@keyframes pulso{0%{transform:scale(.72);opacity:.55}100%{transform:scale(1.5);opacity:0}}
+.pulso{transform-origin:300px 172px;animation:pulso 4.2s cubic-bezier(.2,.6,.3,1) infinite}
+.pulso.b{animation-delay:-2.1s}
+@keyframes flota{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
+.tile{animation:flota 7s ease-in-out infinite}
+@keyframes traza{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.g{stroke-dasharray:100;stroke-dashoffset:0}
+.g1{animation:traza 1.5s .5s cubic-bezier(.6,0,.2,1) both}.g2{animation:traza .6s 1.8s cubic-bezier(.6,0,.2,1) both}
+@keyframes brillo{0%,62%{transform:translateX(-240px) skewX(-20deg)}82%,100%{transform:translateX(240px) skewX(-20deg)}}
+.brillo{animation:brillo 6.5s ease-in-out infinite}
+@keyframes barrido{from{transform:translateY(-160px)}to{transform:translateY(560px)}}
+.barrido{animation:barrido 8s linear infinite}
+@keyframes dato{from{transform:translateX(-220px)}to{transform:translateX(640px)}}
+.dato{animation:dato 7s linear infinite}
+@keyframes sube{0%{transform:translateY(0);opacity:0}15%{opacity:.75}100%{transform:translateY(-330px);opacity:0}}
+.pt{animation:sube 10s linear infinite}
+@keyframes late{0%,100%{opacity:1}50%{opacity:.3}}
+.late{animation:late 2s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#h-clip)">
+<rect width="600" height="560" fill="url(#h-bg)"/>
+<rect width="600" height="560" fill="url(#h-luz)"/>
+<rect width="600" height="560" fill="url(#h-puntos)"/>
+
+<line x1="0" y1="112" x2="600" y2="112" stroke="#8FB2EE" stroke-opacity=".09"/><rect class="dato" x="0" y="111" width="180" height="2" fill="url(#h-dato)" style="animation-duration:6s;animation-delay:-0s"/>
+<line x1="0" y1="224" x2="600" y2="224" stroke="#8FB2EE" stroke-opacity=".09"/><rect class="dato" x="0" y="223" width="180" height="2" fill="url(#h-dato)" style="animation-duration:7.7s;animation-delay:-2.3s"/>
+<line x1="0" y1="336" x2="600" y2="336" stroke="#8FB2EE" stroke-opacity=".09"/><rect class="dato" x="0" y="335" width="180" height="2" fill="url(#h-dato)" style="animation-duration:9.4s;animation-delay:-4.6s"/>
+<line x1="0" y1="448" x2="600" y2="448" stroke="#8FB2EE" stroke-opacity=".09"/><rect class="dato" x="0" y="447" width="180" height="2" fill="url(#h-dato)" style="animation-duration:11.1s;animation-delay:-6.8999999999999995s"/>
+<rect class="barrido" width="600" height="160" fill="url(#h-bar)"/>
+<circle class="pt" cx="40" cy="520" r="1.8" fill="#8FB2EE" style="animation-duration:9s;animation-delay:-0s"/><circle class="pt" cx="130" cy="540" r="1.8" fill="#8FB2EE" style="animation-duration:12s;animation-delay:-3s"/><circle class="pt" cx="235" cy="530" r="1.8" fill="#8FB2EE" style="animation-duration:10s;animation-delay:-6s"/><circle class="pt" cx="305" cy="550" r="1.8" fill="#8FB2EE" style="animation-duration:14s;animation-delay:-1.5s"/><circle class="pt" cx="352.5" cy="520" r="1.8" fill="#8FB2EE" style="animation-duration:11s;animation-delay:-8s"/><circle class="pt" cx="555" cy="540" r="1.8" fill="#8FB2EE" style="animation-duration:13s;animation-delay:-4s"/><circle class="pt" cx="575" cy="500" r="1.8" fill="#8FB2EE" style="animation-duration:9s;animation-delay:-7s"/><circle class="pt" cx="175" cy="550" r="1.8" fill="#8FB2EE" style="animation-duration:15s;animation-delay:-10s"/><circle class="pt" cx="280" cy="520" r="1.8" fill="#8FB2EE" style="animation-duration:12s;animation-delay:-11s"/>
+<g fill="none" stroke="#8FB2EE" stroke-opacity="0.4" stroke-width="2" stroke-linecap="square">
+<path d="M26 48 V26 H48"/><path d="M552 26 H574 V48"/><path d="M574 512 V534 H552"/><path d="M48 534 H26 V512"/>
+</g>
+
+<g class="mono">
+<text class="e1" x="300" y="356" font-size="14.5" letter-spacing="3.5" text-anchor="middle" fill="#8FB2EE">GERMÁN MARTÍNEZ CALVENTE</text>
+<text x="98" y="428" font-size="60.44" font-weight="700" fill="#5B9BFF">&gt;</text>
+<g font-size="64" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+<text class="l0" x="174" y="428">g</text><text class="l1" x="214" y="428">e</text><text class="l2" x="254" y="428">r</text><text class="l3" x="294" y="428">3</text><text class="l4" x="334" y="428">d</text><text class="l5" x="374" y="428">m</text><text class="l6" x="414" y="428">a</text><text class="l7" x="454" y="428">n</text>
+</g>
+<rect class="cur" x="161.11" y="380" width="23.11" height="53.33" rx="2" fill="#3FB950"/>
+<g class="raya"><rect x="98" y="452" width="96.96" height="5" fill="#3FB950"/><rect x="194.96" y="452" width="307.04" height="5" fill="#1565FF"/></g>
+<text class="e2" x="300" y="498" font-size="19" letter-spacing="5.5" text-anchor="middle" fill="#A9B8CC">SOFTWARE DEVELOPER</text>
+<text class="e3" x="300" y="530" font-size="14.5" letter-spacing="4.5" text-anchor="middle" fill="#7F93AD">APPS · BACKENDS · SAAS</text>
+
+</g>
+
+<circle cx="300" cy="172" r="165.6" fill="url(#h-halo)" opacity=".55"/>
+<circle class="pulso" cx="300" cy="172" r="108" fill="none" stroke="#5B9BFF" stroke-width="2"/>
+<circle class="pulso b" cx="300" cy="172" r="108" fill="none" stroke="#5B9BFF" stroke-width="2"/>
+<g class="orb o3"><circle cx="300" cy="172" r="141.12" fill="none" stroke="#8FB2EE" stroke-opacity=".5" stroke-width="5.04" stroke-dasharray="1.5 11.23"/></g>
+<circle cx="300" cy="172" r="129.6" fill="none" stroke="#8FB2EE" stroke-opacity=".16" stroke-width="2"/>
+<g class="orb o2"><circle cx="300" cy="172" r="119.52" fill="none" stroke="#5B9BFF" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="86.4 100.8 28.8 159.48" stroke-linecap="round"/></g>
+<circle cx="300" cy="172" r="106.56" fill="none" stroke="#5B9BFF" stroke-opacity=".42" stroke-width="2.5"/>
+<g class="orb o1"><path d="M300 65.44 A106.56 106.56 0 0 0 210.33 114.43" fill="none" stroke="url(#h-cola)" stroke-width="3.5" stroke-linecap="round"/><circle cx="300" cy="65.44" r="6.12" fill="#3FB950"/><circle cx="300" cy="65.44" r="10.8" fill="#3FB950" opacity=".22"/></g>
+<g class="orb o4"><circle cx="429.6" cy="172" r="4.5" fill="#5B9BFF"/></g>
+
+<g class="tile">
+<rect x="225" y="97" width="150" height="150" rx="42" fill="#1565FF"/>
+<g transform="translate(225 97) scale(1.5) translate(-10 -10)" fill="none" stroke="#0A0E15">
+<path class="g g1" pathLength="100" d="M86 60 A26 26 0 1 1 76.01 39.51" stroke-width="13"/>
+<path class="g g2" pathLength="100" d="M56 60 H86" stroke-width="14"/>
+</g>
+<g clip-path="url(#h-tile)"><rect class="brillo" x="240" y="12" width="120" height="320" fill="url(#h-sheen)"/></g>
+</g>
+
+</g>
+<rect x=".75" y=".75" width="598.5" height="558.5" rx="28" fill="none" stroke="#8FB2EE" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>
